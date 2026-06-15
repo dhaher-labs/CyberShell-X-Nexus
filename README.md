@@ -1,45 +1,84 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=120&section=header&text=CyberShell%20X%20Nexus&fontSize=28&fontColor=D9A441&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20shell%20toolkit%20with%20nexus%20integration&descSize=13&descColor=00D1C7&descAlignY=55" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D9A441,100:00D1C7&height=180&section=header&text=CyberShell-X-Nexus&fontSize=35&fontColor=ffffff&animation=fadeIn" width="100%" />
+
+[![Codeberg](https://img.shields.io/badge/Codeberg-Dhaher--Labs%2FCyberShell-X-Nexus-2185D0?logo=codeberg)](https://codeberg.org/Dhaher-Labs/CyberShell-X-Nexus)
+[![GitLab](https://img.shields.io/badge/Gitlab-Mirror-FC6D26?logo=gitlab)](https://gitlab.com/mulkymalikuldhr/CyberShell-X-Nexus)
+[![GitHub](https://img.shields.io/badge/GitHub-Archive-181717?logo=github)](https://github.com/dhaher-labs/CyberShell-X-Nexus)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+<p align="center">
+  <em>Part of <a href="https://dhaher-labs.codeberg.page">Dhaher Labs</a> &mdash; LLM Tools &bull; Quant &bull; Automated Workflows</em>
+</p>
 
 </div>
 
-## 🛡️ About
+## 📋 Overview
 
-A comprehensive cybersecurity shell toolkit featuring an integrated nexus for unified security operations. Built with TypeScript and Next.js, providing an interactive terminal interface, vulnerability scanning, network analysis, and security assessment tools. Designed for cybersecurity professionals and researchers.
+Advanced shell environment with deep AI integration for intelligent command suggestions, natural language to shell translation, automated troubleshooting, and context-aware scripting assistance across Unix systems.
 
----
+## 🏗️ Architecture
+
+```mermaid
+flowchart TD
+    A[Terminal Input] --> B[Command Parser]
+    B --> C{Natural Language?}
+    C -->|Yes| D[LLM Translator]
+    C -->|No| E[Direct Execute]
+    D --> F[Shell Command]
+    F --> G[Execution Engine]
+    E --> G
+    G --> H[Output Analyzer]
+    H --> I{Error?}
+    I -->|Yes| J[AI Troubleshooter]
+    I -->|No| K[Result Display]
+    J --> K
+    style A fill:#D9A441,color:#000
+    style B fill:#00D1C7,color:#000
+    style C fill:#A78BFA,color:#000
+    style D fill:#D9A441,color:#000
+    style E fill:#00D1C7,color:#000
+    style F fill:#A78BFA,color:#000
+    style G fill:#D9A441,color:#000
+    style H fill:#00D1C7,color:#000
+    style I fill:#A78BFA,color:#000
+    style J fill:#D9A441,color:#000
+    style K fill:#00D1C7,color:#000
+```
+
+## ⚡ Quick Start
+
+```bash
+git clone https://codeberg.org/Dhaher-Labs/CyberShell-X-Nexus.git
+cd CyberShell-X-Nexus
+# Follow setup instructions
+```
 
 ## 🛠️ Tech Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat&logoColor=D9A441) ![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat&logoColor=D9A441) ![React](https://img.shields.io/badge/React-0F172A?style=flat&logoColor=D9A441) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat&logoColor=D9A441)
+| Category | Technology |
+|----------|-----------|
+| Language | Rust, Python |
+| Framework | Custom Shell / LLM API |
+| Runtime | Unix/Linux Native |
 
----
+## 🤝 Contributing
 
-## 🔗 Links
+Contributions are welcome! Check out our [contributing guidelines](CONTRIBUTING.md).
 
-- **Organization:** [Dhaher Labs](https://github.com/dhaher-labs)
-- **Website:** [dhaher-labs.github.io](https://dhaher-labs.github.io)
-- **Founder:** [Mulky Malikul Dhaher](https://github.com/mulkymalikuldhaher)
-- **Category:** Cybersecurity
+## 💰 Sponsor
 
----
+If this project helps you, consider supporting Dhaher Labs:
 
-## 📦 Part of Dhaher Labs Ecosystem
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-D9A441?logo=github-sponsors)](https://github.com/sponsors/dhaher-labs)
 
-This project is part of the **[Dhaher Labs](https://github.com/dhaher-labs)** ecosystem — a collection of 35+ open-source projects focused on practical AI systems, quantitative research, cybersecurity tools, and IoT platforms.
+## 📄 License
 
-<div align="center">
-
-[![Dhaher Labs](https://img.shields.io/badge/Org-Dhaher_Labs-D9A441?style=flat&logo=github)](https://github.com/dhaher-labs)
-[![Website](https://img.shields.io/badge/Web-dhaher--labs.github.io-00D1C7?style=flat&logo=googlechrome)](https://dhaher-labs.github.io)
-
-</div>
+MIT License &mdash; see [LICENSE](LICENSE) for details.
 
 ---
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=80&section=footer&text=Built%20with%20purpose.%20Powered%20by%20curiosity.&fontSize=12&fontColor=00D1C7&animation=fadeIn&fontAlignY=50" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D9A441,100:00D1C7&height=100&section=footer" width="100%" />
 </div>
